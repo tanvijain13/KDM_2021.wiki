@@ -40,6 +40,7 @@ Using the wordnet from the NLTK library.
 * Printing the lemmas of the unambiguous word like "motorcar".
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP3/Documentation/Screen%20Shot%202021-02-08%20at%2011.08.07%20PM.png)
 * Printing the lemma, definition and example of ambiguous words "Light" since it has many variations and can be used in different context.
+
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP3/Documentation/Screen%20Shot%202021-02-08%20at%2011.08.16%20PM.png)
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP3/Documentation/Screen%20Shot%202021-02-08%20at%2011.08.33%20PM.png)
 

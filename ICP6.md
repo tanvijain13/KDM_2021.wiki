@@ -93,5 +93,7 @@ https://github.com/tanvijain13/KDM_2021/blob/main/ICP6/Documentation/Screen%20Sh
 ### pyLDAvis visualization - 
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP6/Documentation/Screen%20Shot%202021-03-01%20at%2011.24.32%20PM.png)
 
-Conclusion :- 
+## Conclusion :- 
 We have 10 different variations with 3 hyper parameters to variate :- Number of topics, eta and alpha. The best value according to me is for variation 10 with since the number of topics is 7 which are well separated. The majority topics cover more or less same number of words except of topic 6 which is comparatively smaller than others and the coherent score is higher than the baseline parameters it is 0.406111702 > 0.373889881(baseline score). 
+
+## Video Link :- [Video Link](https://youtu.be/LBR6mD-07L0)

@@ -13,7 +13,7 @@ here cs stands for coherence score
 ### The Topic-Words matrix -
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP6/Documentation/Screen%20Shot%202021-03-01%20at%2010.50.53%20PM.png)
 ### pyLDAvis visualization - 
-https://github.com/tanvijain13/KDM_2021/blob/main/ICP6/Documentation/Screen%20Shot%202021-03-01%20at%2010.51.09%20PM.png
+![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP6/Documentation/Screen%20Shot%202021-03-01%20at%2010.51.09%20PM.png)
 
 ## Variation 2 :- 
 ### Coherence Score = 0.400667645

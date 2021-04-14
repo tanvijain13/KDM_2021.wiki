@@ -49,6 +49,8 @@ The accuracy is decreased from 0.9190 to 0.8363 when the batch size is decreased
 
 ### f. Report all the changes into a tabular form for easy comparison.
 
+![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP-10/Documentation/Screen%20Shot%202021-04-13%20at%2010.20.07%20PM.png)
+
 Hyper Parameters	          Training	    Test	   Training time per epoch
    	                        Loss    Accuracy Loss	Accuracy
 Original Model	                0.0073	0.9985	0.4068	0.9190	   ~5 seconds

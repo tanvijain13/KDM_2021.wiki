@@ -1,3 +1,5 @@
+
+***
 # ICP 10: Sentimental Analysis
 
 ### Objective :
@@ -58,4 +60,4 @@ Reduces the sampling of neg
 and neutral tweets to 1000	0.0408	0.9876	0.6849	0.8437	   ~2 seconds
 Model with batch size of 128	0.0069	0.9984	0.8721	0.8363	   ~2 seconds
 
-### VIDEO LINK - 
+### VIDEO LINK - [https://youtu.be/73cqlypoODo](https://youtu.be/73cqlypoODo)

@@ -51,15 +51,4 @@ The accuracy is decreased from 0.9190 to 0.8363 when the batch size is decreased
 
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP-10/Documentation/Screen%20Shot%202021-04-13%20at%2010.20.07%20PM.png)
 
-Hyper Parameters	          Training	    Test	   Training time per epoch
-   	                        Loss    Accuracy Loss	Accuracy
-Original Model	                0.0073	0.9985	0.4068	0.9190	   ~5 seconds
-Train/Test split (80/20)	0.0052	0.9989	0.3621	0.9298	   ~5 seconds
-Removed one layer of 500 Units	0.0029	0.9993	0.3490	0.9226	   ~4 seconds
-Added one layer of 3 Units	0.7172	0.6509	0.8391	0.5838	   ~4 seconds
-Changed Dropout ratio to 0.6	0.0100	0.9971	0.3865	0.9249	   ~4 seconds
-Reduces the sampling of neg 
-and neutral tweets to 1000	0.0408	0.9876	0.6849	0.8437	   ~2 seconds
-Model with batch size of 128	0.0069	0.9984	0.8721	0.8363	   ~2 seconds
-
 ### VIDEO LINK - [https://youtu.be/73cqlypoODo](https://youtu.be/73cqlypoODo)

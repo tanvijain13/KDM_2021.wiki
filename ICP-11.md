@@ -42,7 +42,7 @@ I have observed that the accuracy and loss changed as well. The same thing happe
 **Model Accuracy**
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP-11/Documentation/Screen%20Shot%202021-04-19%20at%209.52.19%20PM.png)
 
-** Model Loss**
+**Model Loss**
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP-11/Documentation/Screen%20Shot%202021-04-19%20at%209.52.40%20PM.png)
 
 I also compared the training data with validation data. I found that my model was trained well as you can see the model prediction and the labels are same as shown below:

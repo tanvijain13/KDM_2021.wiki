@@ -26,4 +26,4 @@ Here is final output comapring predicted stock price close and actual stock inpu
 
 ![](https://github.com/tanvijain13/KDM_2021/blob/main/ICP-12/Documentation/Screen%20Shot%202021-04-26%20at%209.34.01%20PM.png)
 
-[Video Link](https://youtu.be/aizJmpqLfbY)
+## [Video Link](https://youtu.be/aizJmpqLfbY)

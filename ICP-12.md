@@ -1,4 +1,4 @@
-## In this ICP we have used LSTM technique to predict stocks price.
+[Video Link](https://youtu.be/aizJmpqLfbY)## In this ICP we have used LSTM technique to predict stocks price.
 
 ## ICP Tasks
 

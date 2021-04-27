@@ -1,6 +1,6 @@
 ## In this ICP we have used LSTM technique to predict stocks price.
 
-### ICP Tasks
+## ICP Tasks
 
 ### For this ICP we used a text data to train the model for text generation, however RNN (including LSTM) are well known for time series data.
 ### Find a time series data (for example a company’s stock report etc.) and create an RNN (or LSTM) to train on that data and make predictions (for example predicting the stocks for that company).
